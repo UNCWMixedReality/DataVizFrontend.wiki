@@ -61,7 +61,9 @@ __ImageDisplay.cs__ handles all functionality related to updating the RawImage c
 The final portion of the puzzle is ScoreAndInstruct.cs. This portion of the program is initiated once the LinkedList reaches it's last node. At this point, the BinaryCanvas is deactivated and replaced with the CompleteCanvas. This canvas shows the users aggregate score for that trial (calculated within ImageTask.cs) and prompts the user as to what to do next. During this prompt, it passes the LinkedList object to the JSON Parser for serialization, at which point the serialized JSON is sent back to the web server for final scoring and storage.
 
 ## Well Friend, we've reached the end of the road
-It's important to note that this is a living document, and I will most likely update it in the future. I will attempt to make note of those updates here, in case you're checking back in for a quick reference. Since this page is heavy on c# scripting information, I've also drafted up a short wiki entry about the structure of various in game buttons and prefabs, to help with the physical unity side of things. 
+It's important to note that this is a living document, and I will most likely update it in the future. I will attempt to make note of those updates here, in case you're checking back in for a quick reference. Since this page is heavy on c# scripting information, I've also drafted up a short wiki entry about the structure of various in game buttons and prefabs, to help with the physical unity side of things.
+
+The code itself has been commented thoroughly. If you feel like I glossed over something in this wiki, I'd encourage you to check out the referenced scripts. Examples such as the process of restoring overlay state after a grid view undo have been commented from top to bottom (that was a fun problem to tackle!).
 
 Some things are accepted as common knowledge in this wiki, such as the underlying linked list data structure. If you're completely new to the project, I've written about this before in some previous diagrams found in the OneDrive. If you're having trouble finding those, message me in the slack @sethangell.
 
