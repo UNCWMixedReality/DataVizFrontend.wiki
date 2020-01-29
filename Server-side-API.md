@@ -1,20 +1,20 @@
 # users application
 
 ## /users/signup
-accepts GET, POST requests
-GET returns html page
-POST
+accepts GET, POST requests . 
+GET returns html page . 
+POST . 
 
 ## /users/recordConsent
-accepts GET, POST requests
-GET returns html page
+accepts GET, POST requests . 
+GET returns html page . 
 
 ## /users/retrieveUserInfo
-accepts GET, POST requests
-GET returns html page
+accepts GET, POST requests . 
+GET returns html page . 
 
 ## /users/getName
-only accepts POST requests
+only accepts POST requests . 
 input
 * pin (header)
 
@@ -24,7 +24,7 @@ returns, HttpResponse [if the request and the input are valid]
 # tasks application
 
 ## /tasks/imageUpload
-only accepts POST requests
+only accepts POST requests . 
 input
 * token, string (header)
 * category, string (header)
@@ -37,7 +37,7 @@ returns, HttpResponse [if the request and the token are valid]
 # data_collection application
 
 ## /data_collection/uploadExperimentParameters
-only accepts POST requests
+only accepts POST requests . 
 input
 * token, string (body)
 * user_id, int (body)
@@ -48,7 +48,7 @@ returns, JsonResponse [if the request and the input are valid]
 * trial_id, int (body) 
 
 ## /data_collection/sendTaskData
-only accepts POST requests
+only accepts POST requests . 
 input
 * token, string (body)
 * trial_id, int (body)
@@ -58,7 +58,7 @@ returns, JsonResponse [if the request and the input are valid]
 * image_tasks, string (body) [has dict of dicts of serializedImage, photoId, imageCorrect]
 
 ## /data_collection/uploadExperimentData
-only accepts POST requests
+only accepts POST requests . 
 input
 * token, string (body)
 * trial_id, int (body)
