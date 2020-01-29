@@ -1,7 +1,7 @@
 # users application
 
 ## /users/signup
-accepts GET, POST requests . 
+accepts GET, POST requests<br/> 
 GET returns html page . 
 POST . 
 
