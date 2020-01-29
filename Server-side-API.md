@@ -17,6 +17,7 @@ GET returns html page
 only accepts POST requests
 input
 * pin (header)
+
 returns, HttpResponse [if the request and the input are valid]
 * the full name of participant, string
 
@@ -29,6 +30,7 @@ input
 * category, string (header)
 * in_category, bool (header)
 * images, (files)
+
 returns, HttpResponse [if the request and the token are valid]
 * a confirmation (string) that upload was successful 
 
@@ -41,6 +43,7 @@ input
 * user_id, int (body)
 * device, string (body)
 * grid, bool (body)
+
 returns, JsonResponse [if the request and the input are valid]
 * trial_id, int (body) 
 
@@ -49,6 +52,7 @@ only accepts POST requests
 input
 * token, string (body)
 * trial_id, int (body)
+
 returns, JsonResponse [if the request and the input are valid]
 * category, string (body)
 * image_tasks, string (body) [has dict of dicts of serializedImage, photoId, imageCorrect]
@@ -59,5 +63,6 @@ input
 * token, string (body)
 * trial_id, int (body)
 * imageTasks 
+
 returns, HttpResponse [if the request and the input are valid]
 * a confirmation (string) that upload was successful 
