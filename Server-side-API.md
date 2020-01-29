@@ -2,7 +2,7 @@
 
 ## /users/signup
 accepts GET, POST requests
--GET returns html page
+GET returns html page
 POST
 
 ## /users/recordConsent
