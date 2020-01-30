@@ -3,15 +3,17 @@
 ## /users/signup
 accepts GET, POST requests<br/> 
 GET returns html page<br/> 
-POST<br/>
+POST
 
 ## /users/recordConsent
 accepts GET, POST requests<br/>
 GET returns html page<br/>
+POST
 
 ## /users/retrieveUserInfo
 accepts GET, POST requests<br/>
 GET returns html page<br/>
+POST
 
 ## /users/getName
 only accepts POST requests<br/>
