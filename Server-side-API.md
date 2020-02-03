@@ -18,7 +18,7 @@ POST
 ## /users/getName
 only accepts POST requests<br/>
 input
-* pin (header)
+* pin (body)
 
 returns, HttpResponse [if the request and the input are valid]
 * the full name of participant, string
@@ -28,9 +28,9 @@ returns, HttpResponse [if the request and the input are valid]
 ## /tasks/imageUpload
 only accepts POST requests<br/>
 input
-* token, string (header)
-* category, string (header)
-* in_category, bool (header)
+* token, string (body)
+* category, string (body)
+* in_category, bool (body)
 * images, (files)
 
 returns, HttpResponse [if the request and the token are valid]
